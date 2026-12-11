@@ -54,7 +54,7 @@
 
 💡 Continuously expanding my expertise in cutting-edge AI research, NLP, and Agentic AI
 
-🌐 Discover more of my work in my [**Professional Portfolio**](https://portfolio-cb08b9ab.fastapicloud.dev/)
+🌐 Discover more of my work in my [**Professional Portfolio**](https://youssefawadalla.fastapicloud.dev)
 
 <br>
 
